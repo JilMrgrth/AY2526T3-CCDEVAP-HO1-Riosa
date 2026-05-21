@@ -4,19 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <title>I'm Not A Robot</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <!-- Header -->
     <header>
-    <input type="checkbox" name="captcha" checked>
-    <span>I AM NOT A ROBOT</span>
-    
+    <section class="captcha">
+        <input type="checkbox" name="captcha" checked>
+        <span>I'm not a robot</span>
+    </section>
+
     <!-- Navigation -->
     <nav>
-        <a href="index.html">Profile</a> |
-        <a href="extra.html">Extras</a> |
-        <a href="#Contact">Contact</a>
+        <a href="index.html">Profile |</a> 
+        <a href="extra.html">Extras |</a>
+        <a href="#Contact">Contact |</a>
     </nav>
     </header>
 
@@ -29,18 +32,19 @@
         <!-- Text section -->
         <h2>Basic Information</h2>
         <section>
-            <h3>Name:</h3>
-            <p>Jilianne Margareth Riosa</p>
-            <h3>Nickname:</h3>
-            <p>Jil</p>
-            <h3>Age:</h3>
-            <p>20</p>
+            <h3>Name</h3>
+            <p><span class="bar"></span>Jilianne Margareth Riosa</p>
+            <h3>Nickname</h3>
+            <p><span class="bar"></span>Jil</p>
+            <h3>Age</h3>
+            <p><span class="bar"></span>20</p>
         </section>
     </aside>
 
-    <section>
-        <h2> Authentication Form </h2>
+    <!-- Form -->
+    <main>
         <form>
+            <h2> Authentication Form </h2><hr>
             <label>My name is: </label>
             <input type="text" placeholder="John Doe" name="name"><br><br>
             <label>Date: </label>
@@ -50,12 +54,13 @@
             <input type="number" placeholder="0" name="captcha"><br><br>
             <input type="submit" value="Authenticate" name="Authenticate">
         </form>
-    </section>
+    </main>
 
     <!-- Footer -->
     <footer id="Contact">
-        <h3>My Contact Information</h3>
-        Email: jilianne_riosa@dlsu.edu.ph <br>GitHub: <a href="https://github.com/JilMrgrth"> @JilMrgrth </a><br>
+        <h3>Contact Information</h3>
+        <p>Email: jilianne_riosa@dlsu.edu.ph</p>  
+        <p>GitHub: <a href="https://github.com/JilMrgrth"> @JilMrgrth </a></p>
     </footer>
 </body>
 
